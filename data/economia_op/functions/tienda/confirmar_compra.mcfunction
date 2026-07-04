@@ -1,0 +1,22 @@
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:1b}}}] if score @s dinero matches 150.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:2b}}}] if score @s dinero matches 300.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:3b}}}] if score @s dinero matches 3500.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:4b}}}] if score @s dinero matches 2000.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:5b}}}] if score @s dinero matches 400.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:6b}}}] if score @s dinero matches 100.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:7b}}}] if score @s dinero matches 1200.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:8b}}}] if score @s dinero matches 250.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:9b}}}] if score @s dinero matches 150.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:10b}}}] if score @s dinero matches 80.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:11b}}}] if score @s dinero matches 120.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:12b}}}] if score @s dinero matches 1200.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:13b}}}] if score @s dinero matches 3500.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:14b}}}] if score @s dinero matches 5000.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:15b}}}] if score @s dinero matches 6500.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:16b}}}] if score @s dinero matches 900.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:17b}}}] if score @s dinero matches 6000.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:18b}}}] if score @s dinero matches 1500.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:19b}}}] if score @s dinero matches 10000.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt={SelectedItem:{tag:{tienda_item:20b}}}] if score @s dinero matches 400.. run function economia_op:tienda/comprar_item
+execute if entity @s[nbt:{SelectedItem:{tag:{tienda_item:21b}}}] if score @s dinero matches 2500.. run function economia_op:tienda/comprar_item
+execute unless entity @s[nbt={SelectedItem:{tag:{tienda_item:1b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:2b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:3b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:4b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:5b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:6b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:7b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:8b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:9b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:10b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:11b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:12b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:13b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:14b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:15b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:16b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:17b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:18b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:19b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:20b}}}] unless entity @s[nbt={SelectedItem:{tag:{tienda_item:21b}}}] run tellraw @s {"text":"No es un artículo de tienda.","color":"red"}

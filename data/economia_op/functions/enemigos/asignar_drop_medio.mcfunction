@@ -1,0 +1,1 @@
+# Drop se maneja vía loot table, no necesita función adicional

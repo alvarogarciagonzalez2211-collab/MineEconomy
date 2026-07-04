@@ -1,0 +1,2 @@
+# Spawn boss alternativo - Oso polar gigante
+summon polar_bear ~ ~ ~ {CustomName:'{"text":"Oso de Hielo Ancestral","color":"aqua","bold":true}',Tags:["golem_boss"],Age:-24000,Health:200.0f,Attributes:[{Name:"generic.maxHealth",Base:200.0d},{Name:"generic.attackDamage",Base:20.0d},{Name:"generic.movementSpeed",Base:0.3d}],ActiveEffects:[{Id:14b,Amplifier:0b,Duration:999999,ShowParticles:0b}]}

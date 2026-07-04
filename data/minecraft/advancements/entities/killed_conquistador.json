@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "killed_conquistador": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "nbt": "{Tags:[\"conquistador\"]}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "economia_op:enemigos/death_loot_conquistador"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "killed_golem_boss": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "nbt": "{Tags:[\"golem_boss\"]}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "economia_op:enemigos/death_loot_boss"
+  }
+}

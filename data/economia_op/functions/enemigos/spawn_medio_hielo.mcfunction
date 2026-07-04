@@ -1,0 +1,2 @@
+# Spawn esqueletos de nieve (versión mediana alternativa)
+summon skeleton ~ ~ ~ {CustomName:'{"text":"Esqueleto de Nieve Anciano","color":"aqua"}',DeathLootTable:"economia_op:entities/conquistador_medio",Health:80.0f,Attributes:[{Name:"generic.maxHealth",Base:80.0d},{Name:"generic.attackDamage",Base:12.0d}],ArmorItems:[{id:"minecraft:iron_boots",Count:1b},{id:"minecraft:iron_leggings",Count:1b},{id:"minecraft:diamond_chestplate",Count:1b},{id:"minecraft:iron_helmet",Count:1b}],HandItems:[{id:"minecraft:bow",Count:1b},{}],ArmorDropChance:0.8,HandDropChance:0.6}

@@ -1,0 +1,1 @@
+function economia_op:tienda/armar_menu_principal

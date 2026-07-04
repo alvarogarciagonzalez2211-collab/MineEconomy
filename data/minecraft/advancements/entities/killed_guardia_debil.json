@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "killed_guardia_debil": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "nbt": "{CustomName:'{\"text\":\"Guardia de Hierro\"}'}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "economia_op:enemigos/death_loot_guardia"
+  }
+}

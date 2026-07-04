@@ -1,0 +1,4 @@
+# Spawn enemigo medio (Husk/Esqueleto de nieve)
+# Usa: /function economia_op:enemigos/spawn_medio
+
+summon husk ~ ~ ~ {CustomName:'{"text":"Conquistador del Desierto","color":"yellow"}',DeathLootTable:"economia_op:entities/conquistador_medio",Health:80.0f,Attributes:[{Name:"generic.maxHealth",Base:80.0d},{Name:"generic.attackDamage",Base:12.0d},{Name:"generic.movementSpeed",Base:0.35d}],ArmorItems:[{id:"minecraft:iron_boots",Count:1b},{id:"minecraft:diamond_leggings",Count:1b},{id:"minecraft:iron_chestplate",Count:1b},{id:"minecraft:iron_helmet",Count:1b}],HandItems:[{id:"minecraft:iron_axe",Count:1b},{}],ArmorDropChance:0.8,HandDropChance:0.6}

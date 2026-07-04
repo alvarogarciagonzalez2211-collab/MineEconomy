@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_ingot",
+          "weight": 5
+        },
+        {
+          "type": "item",
+          "name": "minecraft:gold_ingot",
+          "weight": 3
+        },
+        {
+          "type": "item",
+          "name": "minecraft:emerald",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.25
+        }
+      ],
+      "functions": [
+        {
+          "function": "set_count",
+          "count": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        {
+          "function": "set_name",
+          "name": {"text":"Fragmento de Guardia","italic":false,"color":"gray"}
+        },
+        {
+          "function": "set_nbt",
+          "tag": "{custom_drop:1b,precio:250,CustomModelData:1}"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:gold_ingot"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.5
+        }
+      ],
+      "functions": [
+        {
+          "function": "set_count",
+          "count": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        {
+          "function": "set_name",
+          "name": {"text":"Escama de Guardia","italic":false,"color":"yellow"}
+        },
+        {
+          "function": "set_nbt",
+          "tag": "{custom_drop:1b,precio:100,CustomModelData:2}"
+        }
+      ]
+    }
+  ]
+}
